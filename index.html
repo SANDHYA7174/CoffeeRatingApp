@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Coffee Rating App</title>
+</head>
+
+<body>
+
+<h1>Coffee Rating App</h1>
+
+<table border="1">
+
+<tr>
+<th>Coffee</th>
+<th>Votes</th>
+<th>Action</th>
+</tr>
+
+{% for coffee in coffees %}
+
+<tr>
+<td>{{ coffee[1] }}</td>
+<td>{{ coffee[2] }}</td>
+
+<td>
+<a href="/vote/{{ coffee[0] }}">
+<button>Vote</button>
+</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
